@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Evitar indexación de URLs inexistentes -->
+    <meta name="robots" content="noindex,follow">
+    <!-- Si tu sitio vive en subcarpeta, ponela acá como data-home, ej: /capacitacion-digita/ -->
+    <meta id="home-meta" data-home="/">
+    <title>Página no encontrada (404)</title>
+
+    <!-- Tailwind CDN (como en tu versión) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tus estilos movidos del <style> a styles.css -->
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body class="bg-gradient-to-br from-[#030d33] via-[#001a2e] to-[#003537] min-h-screen">
+    <!-- Floating Background Elements -->
+    <div class="floating-elements">
+        <div class="floating-circle w-32 h-32 top-10 left-10" style="animation-delay: 0s;"></div>
+        <div class="floating-circle w-24 h-24 top-1/4 right-20" style="animation-delay: 2s;"></div>
+        <div class="floating-circle w-40 h-40 bottom-20 left-1/4" style="animation-delay: 4s;"></div>
+        <div class="floating-circle w-20 h-20 bottom-1/3 right-10" style="animation-delay: 1s;"></div>
+    </div>
+
+    <div class="relative z-10 min-h-screen flex items-center justify-center p-4">
+        <div class="w-full max-w-lg">
+
+            <!-- Code Entry Screen -->
+            <div id="codeEntry" class="step-container step-enter">
+                <div class="bg-white/10 backdrop-blur-lg rounded-3xl p-8 shadow-2xl border border-white/20">
+                    <h1 class="text-4xl font-bold text-white mb-2 text-center">404</h1>
+                    <p class="text-white/80 text-lg text-center">Esta página no se encuentra disponible en estos
+                        momentos. Disculpe las molestias.</p>
+                    <!-- Único botón -->
+                    <button id="smartBack" type="button"
+                        class="w-full bg-gradient-to-r from-blue-500 to-purple-600 text-white font-semibold py-4 px-6 rounded-2xl transition-all duration-300 transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none text-lg mt-5">Cargando…</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="./js/404.js"></script>
+</body>
+
+</html>
